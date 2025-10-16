@@ -1,0 +1,18 @@
+const express = require('express');
+const bodyParser = require('body-parser');
+const cors = require('cors');
+
+const authRoutes = require('./routes/auth');
+const ticketRoutes = require('./routes/tickets');
+
+const app = express();
+const PORT = 5000;
+
+app.use(cors());
+app.use(bodyParser.json());
+
+// Routes
+app.use('/api/auth', authRoutes);
+app.use('/api/tickets', ticketRoutes);
+
+app.listen(PORT, () => console.log(`Server running at http://localhost:${PORT}`));

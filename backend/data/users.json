@@ -1,0 +1,14 @@
+[
+  {
+    "btId": "1234",
+    "name": "Puneet",
+    "email": "puneet@gmail.com",
+    "password": "$2b$10$K3D3FIDOBprboCTdRQRc8.xbW1Ktv/E.Cf1yppK9KSXNa6EcBAMSe"
+  },
+  {
+    "btId": "12345",
+    "name": "Aditya",
+    "email": "aditya@gmail.com",
+    "password": "$2b$10$sKMl8RoB0IECwwmSAtjvB.5B6T1FSr5XtxwK95AjOwrSv/.HLZxnK"
+  }
+]
